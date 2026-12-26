@@ -369,7 +369,7 @@ function plaque(title, items, emptyTx){
 function render() {
   pendingRender = false;
   $("ahead").innerHTML = plaque("Впереди", plans.filter(p => !p.done), "Пока нет планов — добавь первый сверху");
-  $("donebox").innerHTML = plaque("Уже сделали", plans.filter(p => p.done), "Здесь появятся планы, которые мы уже сбыли ♡");
+  $("donebox").innerHTML = plaque("Уже сделали", plans.filter(p => p.done), "Здесь появятся планы, которые мы уже сделали ♡");
   const total = plans.length, done = plans.filter(p => p.done).length;
   $("progress").textContent = `Сделано ${done} из ${total}`;
   $("fill").style.width = total ? (done/total*100) + "%" : "0";
